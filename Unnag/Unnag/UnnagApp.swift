@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct UnwallApp: App {
+struct UnnagApp: App {
     var body: some Scene {
         WindowGroup {
             SetupView()

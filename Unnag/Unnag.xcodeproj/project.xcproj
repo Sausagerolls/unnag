@@ -13,15 +13,15 @@
   "files": [
     {
       "kind": "group",
-      "path": "Unwall",
+      "path": "Unnag",
       "children": [
-        { "path": "UnwallApp.swift", "target-membership": [ "Unwall/compile-sources" ] },
-        { "path": "SetupView.swift", "target-membership": [ "Unwall/compile-sources" ] },
+        { "path": "UnnagApp.swift", "target-membership": [ "Unnag/compile-sources" ] },
+        { "path": "SetupView.swift", "target-membership": [ "Unnag/compile-sources" ] },
         {
           "kind": "variant-group",
           "name": "LaunchScreen.storyboard",
           "target-membership": [
-            "Unwall/resources",
+            "Unnag/resources",
           ],
           "children": [
             {
@@ -29,47 +29,47 @@
             },
           ],
         },
-        { "path": "Assets.xcassets", "target-membership": [ "Unwall/resources" ] },
+        { "path": "Assets.xcassets", "target-membership": [ "Unnag/resources" ] },
         { "path": "Info.plist" },
       ],
     }, {
       "kind": "group",
-      "path": "Unwall Extension",
+      "path": "Unnag Extension",
       "children": [
         {
           "kind": "group",
-          "path": "<PROJECT>/Unwall Extension",
+          "path": "<PROJECT>/Unnag Extension",
           "name": "Resources",
           "children": [
-            { "path": "../../extension/images", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/manifest.json", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/content.js", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/settings.js", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/popup.html", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/popup.css", "target-membership": [ "Unwall Extension/resources" ] },
-            { "path": "../../extension/popup.js", "target-membership": [ "Unwall Extension/resources" ] },
+            { "path": "../../extension/images", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/manifest.json", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/content.js", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/settings.js", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/popup.html", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/popup.css", "target-membership": [ "Unnag Extension/resources" ] },
+            { "path": "../../extension/popup.js", "target-membership": [ "Unnag Extension/resources" ] },
           ],
         },
-        { "path": "SafariWebExtensionHandler.swift", "target-membership": [ "Unwall Extension/compile-sources" ] },
+        { "path": "SafariWebExtensionHandler.swift", "target-membership": [ "Unnag Extension/compile-sources" ] },
         { "path": "Info.plist" },
       ],
     }, {
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/Unwall.app", "id": "847DF35430D031260029557E", "type": "wrapper.application", "index": false },
-        { "path": "<PRODUCTS>/Unwall Extension.appex", "id": "847DF37130D031270029557E", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Unwall/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/Unnag.app", "id": "847DF35430D031260029557E", "type": "wrapper.application", "index": false },
+        { "path": "<PRODUCTS>/Unnag Extension.appex", "id": "847DF37130D031270029557E", "type": "wrapper.app-extension", "index": false, "target-membership": [ { "build-phase": "Unnag/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
       ],
     },
   ],
   "targets": [
     {
-      "name": "Unwall",
+      "name": "Unnag",
       "id": "847DF35330D031260029557E",
-      "product": "Products/Unwall.app",
+      "product": "Products/Unnag.app",
       "product-type": "application",
       "dependencies": [
-        "Unwall Extension",
+        "Unnag Extension",
       ],
       "build-phases": [
         "compile-sources",
@@ -87,8 +87,8 @@
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "2",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "Unwall/Info.plist",
-        "INFOPLIST_KEY_CFBundleDisplayName": "Unwall",
+        "INFOPLIST_FILE": "Unnag/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Unnag",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
         "INFOPLIST_KEY_UILaunchStoryboardName": "LaunchScreen",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
@@ -103,7 +103,7 @@
           "-framework",
           "SafariServices",
         ],
-        "PRODUCT_BUNDLE_IDENTIFIER": "com.jakewatts.unwall",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.jakewatts.unnag",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
@@ -114,9 +114,9 @@
         "TARGETED_DEVICE_FAMILY": "1,2",
       },
     }, {
-      "name": "Unwall Extension",
+      "name": "Unnag Extension",
       "id": "847DF37030D031270029557E",
-      "product": "Products/Unwall Extension.appex",
+      "product": "Products/Unnag Extension.appex",
       "product-type": "app-extension",
       "build-phases": [
         "compile-sources",
@@ -127,8 +127,8 @@
         "CODE_SIGN_STYLE": "Automatic",
         "CURRENT_PROJECT_VERSION": "2",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "Unwall Extension/Info.plist",
-        "INFOPLIST_KEY_CFBundleDisplayName": "Unwall Extension",
+        "INFOPLIST_FILE": "Unnag Extension/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "Unnag Extension",
         "INFOPLIST_KEY_NSHumanReadableCopyright": "",
         "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
         "LD_RUNPATH_SEARCH_PATHS": [
@@ -141,7 +141,7 @@
           "-framework",
           "SafariServices",
         ],
-        "PRODUCT_BUNDLE_IDENTIFIER": "com.jakewatts.unwall.Extension",
+        "PRODUCT_BUNDLE_IDENTIFIER": "com.jakewatts.unnag.Extension",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "SKIP_INSTALL": "YES",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",

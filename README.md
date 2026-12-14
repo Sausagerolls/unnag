@@ -1,4 +1,4 @@
-# Unwall for Reddit
+# Unnag
 
 An iOS Safari extension that cleans up Reddit's mobile website:
 
@@ -6,16 +6,16 @@ An iOS Safari extension that cleans up Reddit's mobile website:
 - Hides the Open App button.
 - Hides the "Sign in with Google" popup. The Google button on the login page still works.
 
-Each feature has its own switch. Open Reddit in Safari, tap the page menu in the address bar, then tap Unwall.
+Each feature has its own switch. Open Reddit in Safari, tap the page menu in the address bar, then tap Unnag.
 
 ## Install on your iPhone
 
 You need a Mac with Xcode 27 and an iPhone or iPad on iOS 17 or later. With a free Apple account, the app stops working after 7 days until you run it from Xcode again.
 
-1. Open `Unwall/Unwall.xcodeproj` in Xcode.
-2. Under Signing & Capabilities, choose your own team for both targets, Unwall and Unwall Extension. If Xcode says the bundle identifier is taken, change `com.jakewatts.unwall` to your own in both targets. The extension's identifier must stay the app's identifier plus `.Extension`.
+1. Open `Unnag/Unnag.xcodeproj` in Xcode.
+2. Under Signing & Capabilities, choose your own team for both targets, Unnag and Unnag Extension. If Xcode says the bundle identifier is taken, change `com.jakewatts.unnag` to your own in both targets. The extension's identifier must stay the app's identifier plus `.Extension`.
 3. Connect your iPhone, choose it as the run destination, and press Run.
-4. On the iPhone, open Settings > Apps > Safari > Extensions > Unwall. Turn on Allow Extension and set reddit.com to Allow. (On iOS 17, start at Settings > Safari > Extensions.)
+4. On the iPhone, open Settings > Apps > Safari > Extensions > Unnag. Turn on Allow Extension and set reddit.com to Allow. (On iOS 17, start at Settings > Safari > Extensions.)
 5. Reload any open Reddit tabs.
 
 ## How it works

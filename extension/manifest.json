@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Unwall for Reddit",
+  "name": "Unnag",
   "version": "1.1.0",
   "description": "Cleaner Reddit in Safari. Removes the app block, the Open App button and Google's sign-in popup.",
   "icons": {
@@ -28,7 +28,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Unwall",
+    "default_title": "Unnag",
     "default_icon": {
       "48": "images/icon-48.png",
       "96": "images/icon-96.png"

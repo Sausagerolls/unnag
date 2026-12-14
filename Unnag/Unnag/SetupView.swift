@@ -3,7 +3,7 @@ import SwiftUI
 
 struct SetupView: View {
     private static let extensionID = "\(Bundle.main.bundleIdentifier ?? "").Extension"
-    private static let supportURL = URL(string: "https://github.com/Sausagerolls/unwall-for-reddit/issues")!
+    private static let supportURL = URL(string: "https://github.com/Sausagerolls/unnag/issues")!
     private static let redditURL = URL(string: "https://www.reddit.com")!
 
     @Environment(\.scenePhase) private var scenePhase
@@ -21,7 +21,7 @@ struct SetupView: View {
                             .resizable()
                             .frame(width: 96, height: 96)
                             .accessibilityHidden(true)
-                        Text("Cleaner Reddit in Safari")
+                        Text("Browse without the nagging")
                             .font(.title2.bold())
                         if let isEnabled {
                             Label(
@@ -52,16 +52,16 @@ struct SetupView: View {
                 } header: {
                     Text("What it does")
                 } footer: {
-                    Text("To switch features on or off, open Reddit in Safari, tap the page menu in the address bar, then tap Unwall.")
+                    Text("To switch features on or off, open Reddit in Safari, tap the page menu in the address bar, then tap Unnag.")
                 }
 
                 Section {
                     Link("Get help", destination: Self.supportURL)
                 } footer: {
-                    Text("Unwall runs only on reddit.com. It collects no data. It is not affiliated with Reddit.")
+                    Text("Unnag currently runs only on reddit.com. It collects no data. It is not affiliated with Reddit.")
                 }
             }
-            .navigationTitle("Unwall")
+            .navigationTitle("Unnag")
             .navigationBarTitleDisplayMode(.inline)
         }
         .task(id: scenePhase) {
@@ -73,9 +73,9 @@ struct SetupView: View {
         if #available(iOS 26.2, *) {
             "Tap Open Settings below."
         } else if #available(iOS 18.0, *) {
-            "Open Settings > Apps > Safari > Extensions > Unwall."
+            "Open Settings > Apps > Safari > Extensions > Unnag."
         } else {
-            "Open Settings > Safari > Extensions > Unwall."
+            "Open Settings > Safari > Extensions > Unnag."
         }
     }
 
