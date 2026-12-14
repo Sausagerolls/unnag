@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Unwall for Reddit",
-  "version": "1.0.0",
-  "description": "Removes the 'get the app to keep going' block from Reddit's mobile website.",
+  "version": "1.1.0",
+  "description": "Cleaner Reddit in Safari. Removes the app block, the Open App button and Google's sign-in popup.",
   "icons": {
     "48": "images/icon-48.png",
     "96": "images/icon-96.png",
@@ -12,9 +12,26 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://reddit.com/*", "*://*.reddit.com/*"],
-      "js": ["content.js"],
+      "matches": [
+        "*://reddit.com/*",
+        "*://*.reddit.com/*"
+      ],
+      "js": [
+        "settings.js",
+        "content.js"
+      ],
       "run_at": "document_start"
     }
-  ]
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Unwall",
+    "default_icon": {
+      "48": "images/icon-48.png",
+      "96": "images/icon-96.png"
+    }
+  }
 }

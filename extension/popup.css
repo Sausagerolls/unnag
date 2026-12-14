@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  min-width: 280px;
+  font: -apple-system-body;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font: -apple-system-headline;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 48px;
+  border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+input {
+  flex: none;
+  accent-color: #ff6b33;
+}

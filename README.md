@@ -1,6 +1,12 @@
 # Unwall for Reddit
 
-An iOS Safari extension that removes the "get the app to keep going" block from Reddit's mobile website and lets the page scroll again.
+An iOS Safari extension that cleans up Reddit's mobile website:
+
+- Removes the "get the app to keep going" block and lets the page scroll again.
+- Hides the Open App button.
+- Hides the "Sign in with Google" popup. The Google button on the login page still works.
+
+Each feature has its own switch. Open Reddit in Safari, tap the page menu in the address bar, then tap Unwall.
 
 ## Install on your iPhone
 
@@ -16,11 +22,11 @@ You need a Mac with Xcode 27 and an iPhone or iPad on iOS 17 or later. With a fr
 
 Reddit adds a `configured-xpromo-modal` element that opens the app sheet and puts the class `rpl-scroll-lock` on the page. `extension/content.js` removes the element as soon as it appears and releases the lock.
 
-It leaves the cookie banner, menus and adult-content prompts alone. It runs only on reddit.com, and it collects and sends no data.
+It leaves the cookie banner, menus and adult-content prompts alone. It runs only on reddit.com. Your switch settings stay on your device, and it collects and sends no data.
 
 ## If the block comes back
 
-Reddit has probably renamed the element. Update `HOST`, `SHEET` and `SCROLL_LOCK` at the top of `extension/content.js`, then run the app again from Xcode.
+Reddit has probably renamed the element. Update `HOST`, `SHEET`, `SCROLL_LOCK` and `HIDE` at the top of `extension/content.js`, then run the app again from Xcode.
 
 ## License
 
